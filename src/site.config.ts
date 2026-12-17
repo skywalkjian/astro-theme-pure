@@ -7,7 +7,7 @@ export const theme: ThemeUserConfig = {
   /** Will be used in index page & copyright declaration */
   author: 'Chen Yujian',
   /** Description metadata for your website. Can be used in page metadata. */
-  description: 'Chen Yujian is an undergraduate at Peking University studying generative models for fast, efficient text and image generation.',
+  description: 'Chen Yujian is an undergraduate at Peking University studying generative models and efficient sampling.',
   /** The default favicon for your site which should be a path to an image in the `public/` directory. */
   favicon: '/favicon/favicon.ico',
   /** Specify the default language for this site. */

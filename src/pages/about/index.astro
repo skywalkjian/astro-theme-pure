@@ -7,11 +7,23 @@ export const prerender = true
 <AcademicPage title='About'>
   <div class='bio'>
     <p>
-      I’m an undergraduate at Peking University studying artificial intelligence. I started out
-      working on AI infrastructure and am now broadly interested in generative modeling.
-      My work on efficient generative models spans diffusion language models and one-step
-      image generators.
+      I’m an undergraduate studying artificial intelligence at Peking University and an
+      Ace Top Intern on the Multimodal Team at RedNote Dots. I started out working on AI
+      infrastructure and now study generative modeling.
     </p>
+
+    <section>
+      <h2>Research interests</h2>
+      <p>
+        How few sampling steps does a model need to generate coherent text or a detailed image?
+      </p>
+      <p>
+        I study how score distillation can help continuous diffusion language models generate
+        text in just a few steps. For one-step image generators, I explore how transformer
+        architectures and reward-guided post-training affect visual fidelity and how closely
+        an image matches its prompt.
+      </p>
+    </section>
 
     <section>
       <h2>Outside research</h2>
@@ -53,6 +65,10 @@ export const prerender = true
 
   p {
     color: hsl(var(--muted-foreground));
+  }
+
+  p + p {
+    margin-top: 0.8rem;
   }
 
   .contacts {

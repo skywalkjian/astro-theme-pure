@@ -1,0 +1,85 @@
+% !TeX program = xelatex
+% Compile with XeLaTeX and copy the resulting PDF to public/cv/moderncv.pdf.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=20mm,top=18mm,bottom=16mm]{geometry}
+\usepackage{fontspec,fontawesome5,enumitem,accsupp}
+\usepackage[hidelinks,unicode]{hyperref}
+\hypersetup{pdftitle={Chen Yujian — Curriculum Vitae},pdfauthor={Chen Yujian}}
+\setmainfont{texgyretermes}[
+  Extension=.otf, UprightFont=*-regular, ItalicFont=*-italic,
+  BoldFont=*-bold, BoldItalicFont=*-bolditalic]
+\newfontfamily\headingface{LibertinusSerif-Semibold.otf}[LetterSpace=3]
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=16pt,labelsep=6pt,topsep=6pt,itemsep=4pt,parsep=0pt,partopsep=0pt}
+\raggedright
+\hyphenpenalty=10000
+\newcommand{\cvicon}[1]{\BeginAccSupp{ActualText={}}\faIcon{#1}\EndAccSupp{}}
+\newcommand{\cvsection}[2]{%
+  \par\addvspace{19pt}
+  {\makebox[20pt][l]{\cvicon{#1}}{\headingface\scshape\fontsize{15}{18}\selectfont #2}\par}
+  \vspace{4pt}\hrule height .45pt\vspace{9pt}}
+\newcommand{\position}[4]{%
+  {\large\textbf{#1}, #2\hfill #3\par}
+  \vspace{3pt}#4\par}
+\newcommand{\supervisor}[2]{\quad Supervised by \href{#1}{\textbf{#2}}}
+\newcommand{\paper}[4]{%
+  \href{#1}{\textbf{#2}}\par
+  \vspace{2pt}#3\par
+  \vspace{2pt}#4\par}
+
+\begin{document}
+{\centering
+  {\headingface\scshape\fontsize{27}{31}\selectfont Chen Yujian\par}
+  \vspace{7pt}
+  {\sffamily
+   \href{mailto:yj_chen@stu.pku.edu.cn}{\cvicon{envelope}\enspace yj\_chen@stu.pku.edu.cn}
+   \quad\textperiodcentered\quad
+   \href{https://github.com/skywalkjian}{\cvicon{github}\enspace skywalkjian}
+   \quad\textperiodcentered\quad
+   \href{https://skywalkjian-site.vercel.app/}{\cvicon{link}\enspace Homepage}\par}}
+
+\fontsize{11.5}{15.5}\selectfont
+\cvsection{flask}{Research Interests}
+I work on next-generation generative models for text and images. My goal is to minimize inference time and computational cost while preserving output quality. I study score distillation for continuous diffusion language models and reward-guided post-training for one-step image generators.
+
+\cvsection{graduation-cap}{Education}
+\position{Peking University (PKU)}{Beijing, China}{Sep 2024 -- Present}
+  {\textit{B.S.} in Artificial Intelligence, EECS, expected July 2028}
+
+\cvsection{users}{Experience}
+\position{RedNote Dots}{Beijing, China}{Apr 2026 -- Present}
+  {\textit{Ace Top Intern, Multimodal Team}\supervisor{https://pkulwj1994.github.io/}{Weijian Luo}}
+\begin{itemize}
+  \item Design and test transformer architectures for image generation, focusing on full-history representation fusion and depth routing.
+  \item Develop reward-guided post-training methods to improve visual fidelity and prompt alignment in one-step image generators.
+\end{itemize}
+
+\vspace{8pt}
+\position{The Chinese University of Hong Kong, Shenzhen}{Remote}{Jul 2026 -- Sep 2026}
+  {\textit{Research Assistant}\supervisor{https://hu-tianyang.github.io/}{Tianyang Hu}}
+\begin{itemize}
+  \item Explored architectures for continuous diffusion language models.
+\end{itemize}
+
+\vspace{8pt}
+\position{Huawei}{Beijing, China}{Nov 2025 -- Jan 2026}
+  {\textit{R\&D Intern, MindSpore (Distributed and Parallel Computing Lab)}}
+\begin{itemize}
+  \item Developed and tested low-level operators for MindSpore's Megakernel.
+  \item Helped implement operator fusion and optimize task scheduling on heterogeneous hardware.
+\end{itemize}
+
+\cvsection{file-alt}{Papers}
+\fontsize{11.2}{15.5}\selectfont
+\paper{https://arxiv.org/abs/2610.40847}
+  {The Generative Gap Between Speculative Drafter and Continuous Diffusion Language Model}
+  {\textbf{Yujian Chen}, Hao Jiang, Guang Cheng, Weijian Luo, Tianyang Hu}
+  {\href{https://arxiv.org/abs/2610.40847}{arXiv:2610.40847} \enspace\textperiodcentered\enspace October 2026}
+
+\vspace{13pt}
+\paper{https://openreview.net/forum?id=EKOJO3jGHl}
+  {Understanding and Enabling Score Distillation in Continuous Diffusion Language Models}
+  {Hao Jiang, \textbf{Yujian Chen}, Ruixi Chen, Yihong Luo, Guang Cheng, Weijian Luo, Tianyang Hu}
+  {Accepted at ICLR 2027 \enspace\textperiodcentered\enspace \href{https://openreview.net/forum?id=EKOJO3jGHl}{OpenReview}}
+\end{document}
